@@ -1,2 +1,3 @@
-# cinephon-studio
-cinephon Studio: home page and privacy policy
+# cinephon Studio
+
+Home page and privacy policy.
